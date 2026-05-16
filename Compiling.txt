@@ -1,0 +1,12 @@
+﻿2. cd C:\Users\Adm\Desktop\sources
+g++ -std=c++17 -O2 -o planetohod_s2.exe planetohod_section2.cpp -I..
+.\planetohod_s2.exe
+3. cd C:\Users\Adm\Desktop\Planetohod\sources
+g++ -std=c++17 -O2 -o planetohod_s3.exe planetohod_section3.cpp -I..
+.\planetohod_s3.exe
+4. cd C:\Users\Adm\Desktop\Planetohod\sources
+g++ -std=c++17 -O2 -o planetohod_s4.exe planetohod_section4.cpp -I..
+.\planetohod_s4.exe
+5. cd C:\Users\Adm\Desktop\Planetohod\sources
+g++ -std=c++17 -O2 -o planetohod_s5.exe planetohod_section5.cpp -I..
+.\planetohod_s5.exe
